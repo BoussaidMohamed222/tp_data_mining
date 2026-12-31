@@ -1,0 +1,417 @@
+{
+  "step1_grid": {
+    "orig_lat": 191,
+    "orig_lon": 211,
+    "orig_cells": 40301,
+    "new_lat": 95,
+    "new_lon": 105,
+    "new_cells": 9975,
+    "reduction_factor": 4.04,
+    "initial_rows": 1197000,
+    "valid_land_rows": 1109160,
+    "dropped_sea_rows": 87840,
+    "land_cells_per_month": 9243
+  },
+  "anomaly_quantification": {
+    "surface_net_solar_radiation": {
+      "pre_2022_mean": 14337907.0,
+      "anom_window_mean": 7134346.0,
+      "ratio_anom_to_pre": 0.49758628010749817
+    },
+    "surface_net_thermal_radiation": {
+      "pre_2022_mean": -9959493.0,
+      "anom_window_mean": -4683410.5,
+      "ratio_anom_to_pre": 0.4702458679676056
+    },
+    "surface_sensible_heat_flux": {
+      "pre_2022_mean": -3674874.5,
+      "anom_window_mean": -1585020.125,
+      "ratio_anom_to_pre": 0.4313127100467682
+    },
+    "surface_latent_heat_flux": {
+      "pre_2022_mean": -695659.5,
+      "anom_window_mean": -246212.0625,
+      "ratio_anom_to_pre": 0.3539261221885681
+    },
+    "total_evaporation": {
+      "pre_2022_mean": -0.0002781482180580497,
+      "anom_window_mean": -9.844864689512178e-05,
+      "ratio_anom_to_pre": 0.3539431095123291
+    },
+    "total_precipitation": {
+      "pre_2022_mean": 0.00024499749997630715,
+      "anom_window_mean": 8.790705032879487e-05,
+      "ratio_anom_to_pre": 0.3588079512119293
+    },
+    "runoff": {
+      "pre_2022_mean": 6.580876743100816e-06,
+      "anom_window_mean": 1.745843178468931e-06,
+      "ratio_anom_to_pre": 0.26529034972190857
+    }
+  },
+  "anomaly_rows": 166374,
+  "discretization": {
+    "t_min": -4.006195068359375,
+    "t_max": 41.158599853515625,
+    "width": 15.054931640625,
+    "bins": [
+      -4.006195068359375,
+      11.048736572265625,
+      26.103668212890625,
+      41.158599853515625
+    ],
+    "train_n": 887328,
+    "test_n": 212589,
+    "train_raw_counts": {
+      "Low": 68934,
+      "Medium": 438265,
+      "High": 380129
+    },
+    "test_counts": {
+      "Low": 7500,
+      "Medium": 106141,
+      "High": 98948
+    },
+    "iqr_clipping": {
+      "2m_temperature": {
+        "Q1": 16.441986083984375,
+        "Q3": 31.394195556640625,
+        "lower": -5.986328125,
+        "upper": 53.822509765625,
+        "train_clipped_pct": 0.0,
+        "test_clipped_pct": 0.0
+      },
+      "2m_dewpoint_temperature": {
+        "Q1": -1.756500244140625,
+        "Q3": 5.511383056640625,
+        "lower": -12.6583251953125,
+        "upper": 16.4132080078125,
+        "train_clipped_pct": 1.15,
+        "test_clipped_pct": 1.31
+      },
+      "surface_net_solar_radiation": {
+        "Q1": 11468182.5,
+        "Q3": 17015673.0,
+        "lower": 3146946.75,
+        "upper": 25336908.75,
+        "train_clipped_pct": 0.02,
+        "test_clipped_pct": 0.02
+      },
+      "surface_net_thermal_radiation": {
+        "Q1": -11516287.0,
+        "Q3": -8614528.0,
+        "lower": -15868925.5,
+        "upper": -4261889.5,
+        "train_clipped_pct": 0.08,
+        "test_clipped_pct": 0.0
+      },
+      "runoff": {
+        "Q1": 7.450580596923828e-09,
+        "Q3": 5.923211574554443e-07,
+        "lower": -8.698552846908569e-07,
+        "upper": 1.469627022743225e-06,
+        "train_clipped_pct": 16.86,
+        "test_clipped_pct": 13.99
+      },
+      "total_evaporation": {
+        "Q1": -0.00019847945077344775,
+        "Q3": -4.301796434447169e-05,
+        "lower": -0.00043167168041691184,
+        "upper": 0.0001901742652989924,
+        "train_clipped_pct": 16.86,
+        "test_clipped_pct": 14.71
+      },
+      "10m_u_component_of_wind": {
+        "Q1": -2.1289918422698975,
+        "Q3": 0.18773341178894043,
+        "lower": -5.604079723358154,
+        "upper": 3.6628212928771973,
+        "train_clipped_pct": 0.45,
+        "test_clipped_pct": 0.29
+      },
+      "10m_v_component_of_wind": {
+        "Q1": -1.3932430744171143,
+        "Q3": 0.16975688934326172,
+        "lower": -3.7377430200576782,
+        "upper": 2.5142568349838257,
+        "train_clipped_pct": 0.5,
+        "test_clipped_pct": 0.52
+      },
+      "surface_pressure": {
+        "Q1": 93872.5,
+        "Q3": 97711.375,
+        "lower": 88114.1875,
+        "upper": 103469.6875,
+        "train_clipped_pct": 4.96,
+        "test_clipped_pct": 4.96
+      },
+      "total_precipitation": {
+        "Q1": 2.8709550292660424e-06,
+        "Q3": 0.00014998526603449136,
+        "lower": -0.00021780051147857193,
+        "upper": 0.00037065673254232934,
+        "train_clipped_pct": 15.31,
+        "test_clipped_pct": 12.65
+      }
+    }
+  },
+  "resampling_infos": [
+    {
+      "regime": "Original (No Resampling)",
+      "n_orig": 887328,
+      "n_final": 887328,
+      "added_pct": 0.0,
+      "removed_pct": 0.0,
+      "counts": {
+        "Low": 68934,
+        "Medium": 438265,
+        "High": 380129
+      }
+    },
+    {
+      "regime": "Controlled SMOTE (+20%)",
+      "n_orig": 887328,
+      "n_final": 1064794,
+      "added_pct": 20.0,
+      "removed_pct": 0.0,
+      "counts": {
+        "Low": 246400,
+        "Medium": 438265,
+        "High": 380129
+      }
+    },
+    {
+      "regime": "Controlled Hybrid (+18% / -20%)",
+      "n_orig": 887328,
+      "n_final": 880462,
+      "added_pct": 18.0,
+      "removed_pct": 18.77,
+      "counts": {
+        "Low": 228653,
+        "Medium": 328699,
+        "High": 323110
+      }
+    },
+    {
+      "regime": "Full 1:1:1 SMOTE (+48%)",
+      "n_orig": 887328,
+      "n_final": 1314795,
+      "added_pct": 48.17,
+      "removed_pct": 0.0,
+      "counts": {
+        "Low": 438265,
+        "Medium": 438265,
+        "High": 438265
+      }
+    }
+  ],
+  "chosen_resampling_regime": "Controlled SMOTE (+20%)",
+  "rf_full_reference": {
+    "Accuracy": 0.9234673477931595,
+    "Macro Precision": 0.7976195104868697,
+    "Macro Recall": 0.8419695410742666,
+    "Macro F1": 0.8163028314303437,
+    "Weighted F1": 0.9255340747418248,
+    "Low Precision": 0.5035157444206665,
+    "Low Recall": 0.6588,
+    "Low F1": 0.5707849592791544,
+    "Medium F1": 0.9232460278522097,
+    "High F1": 0.9548775071596669,
+    "RuntimeSec": 113.85694408416748,
+    "TrainN": 1064794
+  },
+  "confusion_matrices": {
+    "KNN": [
+      [
+        6548,
+        952,
+        0
+      ],
+      [
+        10287,
+        89009,
+        6845
+      ],
+      [
+        0,
+        7871,
+        91077
+      ]
+    ],
+    "SVM": [
+      [
+        6538,
+        962,
+        0
+      ],
+      [
+        11053,
+        89682,
+        5406
+      ],
+      [
+        0,
+        8820,
+        90128
+      ]
+    ],
+    "Random Forest": [
+      [
+        5749,
+        1751,
+        0
+      ],
+      [
+        5611,
+        96795,
+        3735
+      ],
+      [
+        0,
+        5356,
+        93592
+      ]
+    ],
+    "AdaBoost": [
+      [
+        6334,
+        1166,
+        0
+      ],
+      [
+        6448,
+        94748,
+        4945
+      ],
+      [
+        0,
+        4999,
+        93949
+      ]
+    ],
+    "Hard Voting": [
+      [
+        6589,
+        911,
+        0
+      ],
+      [
+        8148,
+        94378,
+        3615
+      ],
+      [
+        0,
+        7366,
+        91582
+      ]
+    ],
+    "Soft Voting": [
+      [
+        6490,
+        1010,
+        0
+      ],
+      [
+        7841,
+        94662,
+        3638
+      ],
+      [
+        0,
+        7603,
+        91345
+      ]
+    ],
+    "Random Forest (Full)": [
+      [
+        4941,
+        2559,
+        0
+      ],
+      [
+        4872,
+        97853,
+        3416
+      ],
+      [
+        0,
+        5423,
+        93525
+      ]
+    ]
+  },
+  "rf_feature_importances": [
+    [
+      "T2m",
+      "2m_temperature",
+      0.20718283705109158
+    ],
+    [
+      "SSR",
+      "surface_net_solar_radiation",
+      0.15398738663736555
+    ],
+    [
+      "Month",
+      "month",
+      0.14844936512933787
+    ],
+    [
+      "STR",
+      "surface_net_thermal_radiation",
+      0.1407851260193912
+    ],
+    [
+      "Lat",
+      "latitude",
+      0.06991179056335337
+    ],
+    [
+      "SP",
+      "surface_pressure",
+      0.050393367667631736
+    ],
+    [
+      "Evap",
+      "total_evaporation",
+      0.04937038351330694
+    ],
+    [
+      "D2m",
+      "2m_dewpoint_temperature",
+      0.04001920465530859
+    ],
+    [
+      "Year",
+      "year",
+      0.029133403344783364
+    ],
+    [
+      "U10",
+      "10m_u_component_of_wind",
+      0.028575180898631786
+    ],
+    [
+      "Lon",
+      "longitude",
+      0.02552498241257816
+    ],
+    [
+      "Runoff",
+      "runoff",
+      0.02003003918836788
+    ],
+    [
+      "Precip",
+      "total_precipitation",
+      0.01964884864650641
+    ],
+    [
+      "V10",
+      "10m_v_component_of_wind",
+      0.016988084272345636
+    ]
+  ],
+  "total_runtime_sec": 2006.4
+}

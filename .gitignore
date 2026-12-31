@@ -1,0 +1,20 @@
+# Large climate data files (NetCDF / Zip)
+data/
+*.nc
+*.zip
+
+# Large generated CSV datasets (>100MB exceeds GitHub push limit)
+output_step1/*.csv
+!output_step1/eda_summary_statistics.csv
+!output_step1/eda_summary_statistics_harmonized.csv
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/

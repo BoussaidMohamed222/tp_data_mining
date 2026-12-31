@@ -1,0 +1,108 @@
+{
+  "pca_info": {
+    "2015": {
+      "n_components": 3,
+      "explained_var_pct": [
+        74.92,
+        14.08,
+        6.2
+      ],
+      "total_pct": 95.21
+    },
+    "2024": {
+      "n_components": 4,
+      "explained_var_pct": [
+        71.42,
+        15.5,
+        6.92,
+        2.64
+      ],
+      "total_pct": 96.47
+    }
+  },
+  "best_dbscan_cfg": {
+    "Without PCA": {
+      "eps": 1.139,
+      "min_samples": 35,
+      "tune_sil_2015": 0.5385
+    },
+    "With PCA": {
+      "eps": 0.789,
+      "min_samples": 50,
+      "tune_sil_2015": 0.4122
+    }
+  },
+  "best_ae_latent_dim": 4,
+  "decade_trends": {
+    "National_Mean_Temp": {
+      "slope_per_year": 0.1183,
+      "change_per_decade": 1.064
+    },
+    "Cool_Temp": {
+      "slope_per_year": 0.1517,
+      "change_per_decade": 1.365
+    },
+    "SemiArid_Temp": {
+      "slope_per_year": 0.119,
+      "change_per_decade": 1.071
+    },
+    "Hot_Temp": {
+      "slope_per_year": 0.0932,
+      "change_per_decade": 0.839
+    },
+    "Hot_Pct": {
+      "slope_per_year": 0.0127,
+      "change_per_decade": 0.114
+    },
+    "Fixed_Hot_Pct": {
+      "slope_per_year": 0.8865,
+      "change_per_decade": 7.979
+    },
+    "Fixed_Cool_Pct": {
+      "slope_per_year": -0.2729,
+      "change_per_decade": -2.456
+    },
+    "Hot_Max_Lat_p95": {
+      "slope_per_year": -0.0044,
+      "change_per_decade": -0.039
+    }
+  },
+  "transition_matrix_indep_2015_2024": [
+    [
+      1710,
+      26,
+      0
+    ],
+    [
+      18,
+      3646,
+      63
+    ],
+    [
+      0,
+      55,
+      3725
+    ]
+  ],
+  "transition_matrix_fixed_2015_2024": [
+    [
+      1529,
+      207,
+      0
+    ],
+    [
+      0,
+      2566,
+      1161
+    ],
+    [
+      0,
+      0,
+      3780
+    ]
+  ],
+  "fixed_warming_shift_pct": 14.8,
+  "fixed_cooling_shift_pct": 0.0,
+  "indep_changed_pct": 1.75,
+  "total_runtime_sec": 471.8
+}
